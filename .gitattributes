@@ -1,0 +1,8 @@
+# Check text files out with LF line endings on every platform.
+* text=auto eol=lf
+
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.pdf binary
+*.mp4 binary

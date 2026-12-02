@@ -1,6 +1,6 @@
 # 30-second explainer
 
-[`vantage-explainer-16x9.mp4`](vantage-explainer-16x9.mp4) is 1920 × 1080, 24 fps, about
+`vantage-explainer-16x9.mp4` is 1920 × 1080, 24 fps, about
 31 seconds long, with voiceover and a music bed normalized to −14 LUFS for YouTube, LinkedIn
 and the landing page. [`poster.jpg`](poster.jpg) is a thumbnail taken from the 3D replay
 scene.

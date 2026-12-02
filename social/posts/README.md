@@ -15,7 +15,7 @@ were made with Higgsfield (GPT Image 2.6, high quality) in the site's palette: i
 
 ## Keep the claims honest
 
-These match what ships today ([docs/go-to-market.md](../../../docs/go-to-market.md),
+These match what ships today ([docs/go-to-market.md](https://github.com/nebula-vantage/vantage/blob/main/docs/go-to-market.md),
 "Honest Product Bridge"):
 
 - The 3D replay, landing map and AI video coach are on the **Mac/desktop app** today. The

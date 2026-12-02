@@ -28,7 +28,7 @@ green `#233b30`) and the lowercase `vantage.` wordmark with the orange period.
 - **Match claims to what ships.** 3D replay, the landing map and the AI coach run on the
   Mac/desktop app today. The iPhone app does the on-device tracking. The posts and videos
   that show 3D or coaching say so, or stay general. See "Honest Product Bridge" in
-  [docs/go-to-market.md](../../docs/go-to-market.md).
+  [docs/go-to-market.md](https://github.com/nebula-vantage/vantage/blob/main/docs/go-to-market.md).
 - **It's all AI-generated.** The people, courts and app screens are generated
   illustrations, not real players or app screenshots. Add real screen recordings before
   any paid ads that claim product accuracy, and follow each platform's rules for labeling
